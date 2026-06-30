@@ -1,0 +1,26 @@
+{
+  "name": "my-qa-assignment",
+  "version": "1.0.0",
+  "description": "Playwright UI & API Automation Assignment",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+  "test": "playwright test",
+  "test:ui": "playwright test tests/ui",
+  "test:api": "playwright test tests/api",
+  "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
